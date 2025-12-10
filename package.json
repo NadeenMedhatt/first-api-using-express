@@ -1,0 +1,15 @@
+{
+  "name": "nadeen-medhat-saturday-10-4-offline-assignment4-01141147099",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start:dev": "node --watch main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,200 @@
+{
+	"info": {
+		"_postman_id": "91e72319-9a30-4c07-9cba-388414503776",
+		"name": "Assignment4",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37699001"
+	},
+	"item": [
+		{
+			"name": "add-user",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n   \"name\":\"nadeen\",\r\n   \"email\":\"nadeen1223@gmail.com\",\r\n   \"age\":24\r\n    \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/user",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "patch-user",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n//    \"name\":\"nadeen\",\r\n   \"email\":\"nadeen1223@gmail.com\"\r\n//    \"age\":24\r\n    \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/user/200501b1-1f19-45a1-9db7-99a5dfe2157b",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"user",
+						"200501b1-1f19-45a1-9db7-99a5dfe2157b"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete-user",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/user/200501b1-1f19-45a1-9db7-99a5dfe2157b",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"user",
+						"200501b1-1f19-45a1-9db7-99a5dfe2157b"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get-all-users",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/user",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get-user-by-name",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/user/getByName?name=nad",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"user",
+						"getByName"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "nad"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "filter-user-with-min-age",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/user/filter?minAge=23",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"user",
+						"filter"
+					],
+					"query": [
+						{
+							"key": "minAge",
+							"value": "23"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get-one-user",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/user/7d8d18c1-cd71-4735-a960-3c5aa785cd43",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"user",
+						"7d8d18c1-cd71-4735-a960-3c5aa785cd43"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "url",
+			"value": ""
+		}
+	]
+}
